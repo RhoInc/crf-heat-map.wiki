@@ -1,0 +1,1 @@
+- The database subset variables shall contain values of at most 10 characters.
