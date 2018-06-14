@@ -1,1 +1,1 @@
-- The database subset variables [`subset1`, `subset2`, `subset3`] shall contain values of at most 10 characters.
+- The database subset variables (`subset1`, `subset2`, `subset3`) shall contain values of at most 10 characters.
