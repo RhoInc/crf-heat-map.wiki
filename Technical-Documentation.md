@@ -52,4 +52,8 @@ A data export button is located at the top of the page. Exports will capture the
 * Confirm that selecting Not Ready to Freeze shows only subjects associated with that status
 * Confirm that the Subject Status filter has the following options: All (Default), Completed, Enrolled, Screen Failure
 * Confirm that choosing a Subject Status filter will only show subjects that are associated with that status
+Confirm that the 3 Subset filters appear
+Confirm that the 3 Subset filters default to All
+Confirm that the Subset labels can be applied concurrently
+
 
