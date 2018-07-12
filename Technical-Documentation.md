@@ -41,3 +41,15 @@ If the user opts to turn the cell annotations off, they can still view the annot
 
 ## Export Data
 A data export button is located at the top of the page. Exports will capture the current filtered data along with the raw data. The second tab within the export spreadsheet lists which filters the user has selected to produce the current export
+
+# Regression Tests
+
+### Filters and Options
+Confirm that the 3 dropdown filters at the top of the heat map have the following options. 1: Site, Subject ID, Folder, Form 2: Site, Subject ID, Folder, Form, None 3: Site, Subject ID, Folder, Form, None
+Confirm that the Site drop down filter to the left of the heat map contains all of the sites included with the dataset
+Confirm that selecting a site only will show the data associated with that site
+Confirm that the Subject Freeze Status filter has 2 options: All (Default) and Not Ready to Freeze
+Confirm that selecting Not Ready to Freeze shows only subjects associated with that status
+Confirm that the Subject Status filter has the following options: All (Default), Completed, Enrolled, Screen Failure
+Confirm that choosing a Subject Status filter will only show subjects that are associated with that status
+
