@@ -56,6 +56,8 @@ A data export button is located at the top of the page. Exports will capture the
 * Confirm that the 3 Subset filters default to All
 * Confirm that the Subset labels can be applied concurrently
 * Select and De-Select the checkbox for Display Cell Annotation to confirm that the percentages and queries appear and disappear in the cells (%'s  = completion percentage for blue cells and queries = number of queries for green cells)
+* Confirm that selecting the Expand All checkbox expands the ID column to show all of Subject ID's that are nested
+* Confirm that de-selecting the Expand All checkbox collapses all of the ID's and only the high level ID's are displayed
 
 
 
