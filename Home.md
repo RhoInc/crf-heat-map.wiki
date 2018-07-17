@@ -1,7 +1,7 @@
-# Rave Xplorer Wiki
+# CRF Heat Map Wiki
 
-The Rave Xplorer Wiki contains technical details about usage of the tool.
+The CRF Heat Map Wiki contains technical details about usage of the tool.
 
 # Wiki Pages
 
- - [Configuration](https://github.com/RhoInc/rave-explorer/wiki/Configuration) 
+ - [Configuration](https://github.com/RhoInc/crf-heat-map/wiki/Configuration) 
