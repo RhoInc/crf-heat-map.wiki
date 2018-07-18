@@ -75,12 +75,25 @@ A data export button is located at the top of the page. Exports will capture the
 * Confirm that each option is able to produce an export of the current data opened in excel
 * Confirm that each option is able to produce an export of filtered data opened in excel
 * Confirm that if using the XLSX export option, a second tab appears which lists the filter options that were selected to produce the current data export
-Confirm that "Loading" text appears in the top left of the page when changing nesting or filters
-Confirm that the Subject Status filter is multi-selectable
-Confirm the three nesting controls appear above the chart
-Confirm the 3 Subset controls all have the same width
-Confirm the Webcharts controls appear to the left of the chart
-
-
-
-
+* Confirm that "Loading" text appears in the top left of the page when changing nesting or filters
+* Confirm that the Subject Status filter is multi-selectable
+* Confirm the three nesting controls appear above the chart
+* Confirm the 3 Subset controls all have the same width
+* Confirm the Webcharts controls appear to the left of the chart
+* Confirm that a 'Ready for Freeze' column appears
+* Confirm that a filter appears for 'Subject Freeze Status' and appropriately filters the data
+* Confirm that sliders appear and work as expected at the top of the columns in FF and Chrome
+* Confirm that input boxes appear and work as expected at the top of the columns in IE
+* Confirm that hovering over the header of the Answered Queries column and verify that text appears explaining the column
+* Confirm that if a subject is a nest variable that subject-level characteristics like 'Subject Status' appear in the output of an export
+* Confirm that if a subject is not a nest variable then subject-level characteristics like 'Subject Status' do not appear in the output of an export
+* Verify you can add custom labels to nesting columns
+* Verify that the nest names appear as follows as defaults: Site Name, Subject ID, Folder, Form
+* Confirm that when clicking on the export button, the output does not contain total rows for the nesting columns
+* Verify that a csv export contains information on the currently applied filters
+* Verify that an xlsx export contains information on the currently applied filters in the second tab but does not in the first tab
+* Verify that N/A cells are labeled as such
+* Verify that N/A cells are the same color as 100% columns (Dark blue)
+* Verify that an 'Expand All' button appears and expands all the nests when clicked
+* Verify that subject status, freeze status, and site appear in the export when subject is a nest level
+* Confirm that the subset labels cannot exceed 10 characters
