@@ -75,8 +75,11 @@ A data export button is located at the top of the page. Exports will capture the
 * Confirm that each option is able to produce an export of the current data opened in excel
 * Confirm that each option is able to produce an export of filtered data opened in excel
 * Confirm that if using the XLSX export option, a second tab appears which lists the filter options that were selected to produce the current data export
-
-
+Confirm that "Loading" text appears in the top left of the page when changing nesting or filters
+Confirm that the Subject Status filter is multi-selectable
+Confirm the three nesting controls appear above the chart
+Confirm the 3 Subset controls all have the same width
+Confirm the Webcharts controls appear to the left of the chart
 
 
 
