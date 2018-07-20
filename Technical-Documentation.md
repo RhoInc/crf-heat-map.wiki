@@ -45,22 +45,25 @@ A data export button is located at the top of the page. Exports will capture the
 # Regression Tests
 
 ### Filters and Options
-* Confirm that the 3 dropdown filters at the top of the heat map have the following options. 1: Site, Subject ID, Folder, Form 2: Site, Subject ID, Folder, Form, None 3: Site, Subject ID, Folder, Form, None
-* Confirm that the Site drop down filter to the left of the heat map contains all of the sites included with the dataset
-* Confirm that selecting a site only will show the data associated with that site
+* Confirm that the 3 Summarize by drop-down filters at the top of the heat map have the following options. 1: Site, Subject ID, Folder, Form 2: Site, Subject ID, Folder, Form, None 3: Site, Subject ID, Folder, Form, None
+* Confirm that the default values for the Summarize by filter are Site, Subject ID, and None
+* Confirm that the Summarize by filters display the data in the correct nesting format.  For instance, if the first drop-down is set to Site and the second drop-down is set to Subject ID, then the ID column should initially display Site IDs and when you click on a row it will expand to show the Subject ID rows
+* Confirm that the Site drop-down filter to the left of the heat map contains all of the sites included with the dataset
+* Confirm that the default value for the Site drop-down is All
+* Confirm that selecting a site filters the chart to show only the data associated with that site
 * Confirm that the Subject Freeze Status filter has 2 options: All (Default) and Not Ready to Freeze
+* Confirm that the default value for the Subject Freeze Status filter is All
 * Confirm that selecting Not Ready to Freeze shows only subjects associated with that status
 * Confirm that the Subject Status filter has the following options: All (Default), Completed, Enrolled, Screen Failure
 * Confirm that choosing a Subject Status filter will only show subjects that are associated with that status
-* Confirm that the 3 Subset filters appear
+* Confirm that the default is for all of the Subject Status filter options to be selected
+* Confirm that the 3 Subset filters to the left of the heat map have an option for All
 * Confirm that the 3 Subset filters default to All
-* Confirm that the Subset labels can be applied concurrently
-* Select and De-Select the checkbox for Display Cell Annotation to confirm that the percentages and queries appear and disappear in the cells (%'s  = completion percentage for blue cells and queries = number of queries for green cells)
-* Confirm that selecting the Expand All checkbox expands the ID column to show all of Subject ID's that are nested
-* Confirm that de-selecting the Expand All checkbox collapses all of the ID's and only the high level ID's are displayed
-* Confirm Users can select options from the first drop-down at the top of the page: site, subject, form, or Folder
-* Confirm the first drop down variable is set to Site as the default
-* Confirm that after selecting the first drop down variable, selecting the second and third drop down variables set the subset data
+* Confirm that each Subset filter changes the display appropriately so that only the selected subset data is displayed
+* Select and de-select the checkbox for Display Cell Annotations to confirm that the percentages and queries appear and disappear in the cells (%'s  = completion percentage for blue cells and queries = number of queries for green cells)
+* Confirm that selecting the Expand All checkbox expands the ID column to show all of nested data
+* Confirm that de-selecting the Expand All checkbox collapses all of the nested data and only the high level ID's are displayed
+* Confirm Users can select options from the first drop-down at the top of the page: site, subject, form, or folder
 * Confirm the CRF legend appears at the top of the page. It has %'s that range from light blue to dark blue, with the darker the blue indicating the higher % of complete
 * Confirm the Queries legend appears at the top of the page. It has the number of queries completed that range from light green to dark green with the darker green indicating the higher number of complete
 * Confirm that each column has filter sliders that appear at the top of each column
@@ -68,12 +71,10 @@ A data export button is located at the top of the page. Exports will capture the
 * Confirm that multiple column sliders can be adjusted simultaneously
 * Confirm that the Reset Sliders button removes the filters and returns each column filter to the default
 * Confirm that gridlines appear between cells
-* Confirm that de-selecting Display Cell Annotations removes the data from the cell fields
-* Confirm that once de-selected, hovering over the cells in following fields will still have the % data appear: CRF's Entered, Source Data Verified, Ready for Freeze, Frozen, Signed, and Locked
-* Confirm that once de-selected, hovering over the cells in following fields will still have the query sums data appear: Open Queries, Answered Queries
+* Confirm that when cell annotations are turned off, hovering over the cells in following fields will still have the % data appear: CRF's Entered, Source Data Verified, Ready for Freeze, Frozen, Signed, and Locked
+* Confirm that when cell annotations are turned off, hovering over the cells in following fields will still have the query sums data appear: Open Queries, Answered Queries
 * Confirm that data export buttons appear at the bottom of the page, CSV and XLSX
 * Confirm that each option is able to produce an export of the current data opened in excel
-* Confirm that each option is able to produce an export of filtered data opened in excel
 * Confirm that if using the XLSX export option, a second tab appears which lists the filter options that were selected to produce the current data export
 * Confirm that "Loading" text appears in the top left of the page when changing nesting or filters
 * Confirm that the Subject Status filter is multi-selectable
