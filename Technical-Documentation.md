@@ -54,7 +54,8 @@ A data export button is located at the top of the page. Exports will capture the
 * Confirm that the Subject Freeze Status filter has 2 options: All (Default) and Not Ready to Freeze
 * Confirm that the default value for the Subject Freeze Status filter is All
 * Confirm that selecting Not Ready to Freeze shows only subjects associated with that status
-* Confirm that the Subject Status filter has the following options: All (Default), Completed, Enrolled, Screen Failure
+* Confirm that the Subject Status filter has the following options: Completed, Enrolled, Screen Failure
+* Confirm that the Subject Status filter defaults to selecting all (Completed, Enrolled, Screen Failure)
 * Confirm that choosing a Subject Status filter will only show subjects that are associated with that status
 * Confirm that the default is for all of the Subject Status filter options to be selected
 * Confirm that the 3 Subset filters to the left of the heat map have an option for All
