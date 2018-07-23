@@ -96,4 +96,4 @@ A data export button is located at the top of the page. Exports will capture the
 * Verify that N/A cells are the same color as 100% columns (Dark blue)
 * Verify that an 'Expand All' button appears and expands all the nests when clicked
 * Verify that subject status, freeze status, and site appear in the export when subject is a nest level
-* Confirm that the subset labels cannot exceed 10 characters
+
