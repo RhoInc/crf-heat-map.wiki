@@ -66,7 +66,8 @@ A data export button is located at the top of the page. Exports will capture the
 * Confirm Users can select options from the first drop-down at the top of the page: site, subject, form, or folder
 * Confirm the CRF legend appears at the top of the page. It has %'s that range from light blue to dark blue, with the darker the blue indicating the higher % of complete
 * Confirm the Queries legend appears at the top of the page. It has the number of queries completed that range from light green to dark green with the darker green indicating the higher number of complete
-* Confirm that each column has filter sliders that appear at the top of each column
+* Confirm that each column has filter sliders that appear at the top of each column in Firefox and Chrome
+* Confirm that each column has input boxes that appear at the top of each column in IE
 * Confirm that Form columns have a range of 0% to 100% and Query columns have a range of 0 to the max number of queries within that dataset
 * Confirm that multiple column sliders can be adjusted simultaneously
 * Confirm that the Reset Sliders button removes the filters and returns each column filter to the default
