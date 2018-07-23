@@ -84,8 +84,6 @@ A data export button is located at the top of the page. Exports will capture the
 * Confirm the Webcharts controls appear to the left of the chart
 * Confirm that a 'Ready for Freeze' column appears
 * Confirm that a filter appears for 'Subject Freeze Status' and appropriately filters the data
-* Confirm that sliders appear and work as expected at the top of the columns in FF and Chrome
-* Confirm that input boxes appear and work as expected at the top of the columns in IE
 * Confirm that hovering over the header of the Answered Queries column and verify that text appears explaining the column
 * Confirm that if a subject is a nest variable that subject-level characteristics like 'Subject Status' appear in the output of an export
 * Confirm that if a subject is not a nest variable then subject-level characteristics like 'Subject Status' do not appear in the output of an export
