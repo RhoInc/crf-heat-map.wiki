@@ -89,7 +89,7 @@ A data export button is located at the top of the page. Exports will capture the
 * Confirm that if a subject is not a nest variable then subject-level characteristics like 'Subject Status' do not appear in the output of an export
 * Verify you can add custom labels to nesting columns
 * Verify that the nest names appear as follows as defaults: Site Name, Subject ID, Folder, Form
-* Confirm that when clicking on the export button, the output does not contain total rows for the nesting columns
+* Confirm that when clicking on one of the export buttons, the output does not contain total rows for the nesting columns
 * Verify that a csv export contains information on the currently applied filters
 * Verify that an xlsx export contains information on the currently applied filters in the second tab but does not in the first tab
 * Verify that N/A cells are labeled as such
