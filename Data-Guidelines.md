@@ -18,5 +18,7 @@ The data structure the CRF Heat Map expects is one record per participant ID, pe
 * subset2
 * subset3
 
+## Data Suggestions
+
 - The database subset variables (`subset1`, `subset2`, `subset3`) shall contain values of at most 10 characters.
 - The database subset variables (`subset1`, `subset2`, `subset3`) shall not contain empty strings.  Replace them with _N/A_.
