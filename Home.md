@@ -1,7 +1,3 @@
-# CRF Heat Map Wiki
+# Overview
 
-The CRF Heat Map Wiki contains technical details about usage of the tool.
-
-# Wiki Pages
-
- - [Configuration](https://github.com/RhoInc/crf-heat-map/wiki/Configuration) 
+The CRF Heat Map is a JavaScript library built using Webcharts (1, 2) that creates an interactive heat map of crf and query information for data collected in a clinical trial. See the project [readme](https://github.com/RhoInc/crf-heat-map/blob/master/README.md) for a non-technical overview of the tool, or  [click here](https://rhoinc.github.io/query-overview/build/test-page/) to try a working example.
