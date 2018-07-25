@@ -74,10 +74,14 @@ Regression Tests
 * Verify you can add custom labels to nesting columns
 * Verify that the nest names appear as follows as defaults: Site Name, Subject ID, Folder, Form
 * Verify that an 'Expand All' button appears and expands all the nests when clicked
+
 **Legends**
+
 * Confirm the CRF legend appears at the top of the page. It has %'s that range from light blue to dark blue, with the darker the blue indicating the higher % of complete
 * Confirm the Queries legend appears at the top of the page. It has the number of queries completed that range from light green to dark green with the darker green indicating the higher number of complete
-* Column Sliders and Appearance
+
+**Column Sliders and Appearance**
+
 * Confirm that each column has filter sliders that appear at the top of each column in Firefox and Chrome
 * Confirm that each column has input boxes that appear at the top of each column in IE
 * Confirm that Form columns have a range of 0% to 100% and Query columns have a range of 0 to the max number of queries within that dataset
@@ -86,11 +90,15 @@ Regression Tests
 * Confirm that gridlines appear between cells
 * Verify that N/A cells are labeled as such
 * Verify that N/A cells are the same color as 100% columns (Dark blue)
+
 **Hover**
+
 * Confirm that when cell annotations are turned off, hovering over the cells in following fields will still have the % data appear: CRF's Entered, Source Data Verified, Ready for Freeze, Frozen, Signed, and Locked
 * Confirm that when cell annotations are turned off, hovering over the cells in following fields will still have the query sums data appear: Open Queries, Answered Queries
 * Confirm that hovering over the header of the Answered Queries column and verify that text appears explaining the column
+
 **Exports**
+
 * Confirm that data export buttons appear at the bottom of the page, CSV and XLSX
 * Confirm that each option is able to produce an export of the current data opened in excel
 * Confirm that if using the XLSX export option, a second tab appears which lists the filter options that were selected to produce the current data export
