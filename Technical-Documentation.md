@@ -1,48 +1,48 @@
-# Functional Specifications
+## Functional Specifications
 
-## Filter by Site
+### Filter by Site
 This drop-down allows the user to filter by site on contains all of the sites included within the data set. Selecting a site will only show the data associated with that site.
 
-## Filter by Freeze Status
+### Filter by Freeze Status
 This drop-down allows the user to filter by freeze status. The current options are "All" (default) and "Not Ready to Freeze". Choosing a freeze status will only show subjects that are associated with that freeze status.
 
-## Filter by Subject Status
-This drop-down allows the user to filter by subject status. The current options are "All" (default), "Completed", "Enrolled", and "Screen Failure". Choosing a subject status will only show subjects that are associated with that subject status.
+### Filter by Subject Status
+This multi-select menu allows the user to filter by subject status. The current options are "All" (default), "Completed", "Enrolled", and "Screen Failure". Choosing a subject status will only show subjects that are associated with that subject status.
   
-## Subsetting
+### Subsetting
 System will allow users to subset the data using 3 pre-defined subset groupings. Each subset defaults to "All" and the subsets can be applied concurrently. The labels on these subsets are limited to 10 characters. 
 
-## Display Cell Annotations
-Users can select the checkbox to display the annotation for each cell. This annotation is a calculation of the percentage of completion for blue cells or the number of queries for green cells. Users can unselect the checkbox to remove the annotations in each cell.
+### Display Cell Annotations
+Users can select the checkbox to display the annotation for all cells. This annotation is a calculation of the percentage of completion for blue cells or the number of queries for green cells. Users can unselect the checkbox to remove the annotations in each cell.
 
-## Expand All 
+### Expand All 
 Users can select the checkbox to expand all of the rows nested inside the ID column. Users can unselect the checkbox to collapse the nesting and only show the high level ID data. 
 
-## Show Status Subsetting
+### Show Status Subsetting
 Users can select options from the drop-downs to create a heat map by site, subject, form, or field. The selection made in the first drop-down will be the high-level variable and the selections in the second and third drop-down will further subset the data; the chart will default to show the data by site, with the subjects nested beneath it.
 
-## CRF Legend 
+### CRF Legend 
 This legend indicates the percentage of completion for each form. the CRF legend uses blue shading, with light blue indicating less complete and the dark blue indicating more complete. 
 
-## Queries Legend
+### Queries Legend
 This legend indicates the number of queries captured for each column. The Queries legend uses green shading to indicate query status, with light green indicating less complete and the dark green indicating more complete.
 
-## Column Filter Sliders
+### Column Filter Sliders
 Users have the ability to filter on a column between using an interactive slider. The filter will remove any records that do not fall within range for that column. Forms can be filtered to show data that falls between 0% and 100% and queries can be filtered to show data that falls between 0 and the max number of queries included in the data. Users can apply multiple column filters at a time. Users can reset the sliders to remove all of the column filters at once by selecting the "Reset sliders" button to the left of the slider controls. 
 
-## Gridlines
+### Gridlines
 The system will show small, white gridlines in between cells to separate them and make it easier for the user to differentiate between the column data.
 
-## N/A
+### N/A
 Cells with a denominator of 0 will "N/A" to indicate that the form is not applicable to that instance. These cells are shaded dark blue to indicate that they are complete and they are represented as 100% when the user filters on a column that includes an N/A cell.
 
-## Hover
+### Hover
 If the user opts to turn the cell annotations off, they can still view the annotations by hovering over the cells. If the user hovers over the following fields, they will see the percentage complete for each variable: CRF's Entered, Source Data Verified, Frozen, Signed, and Locked. If the user hovers over the Open Queries or Answered Queries cells, they will see the sum of queries for each cell
 
-## Export Data
-A data export button is located at the top of the page. Exports will capture the current filtered data along with the raw data. The second tab within the export spreadsheet lists which filters the user has selected to produce the current export
+### Export Data
+A data export button is located at the bottom of the page and includes the option to export the data as a CSV or XLSX. Exports will capture the current filtered data along with the raw data. The second tab within the export spreadsheet lists which filters the user has selected to produce the current export.
 
-Regression Tests
+## Regression Tests
 
 **Filters and Options**
 * Confirm that the 3 Summarize by drop-down filters at the top of the heat map have the following options. 1: Site, Subject ID, Folder, Form 2: Site, Subject ID, Folder, Form, None 3: Site, Subject ID, Folder, Form, None
