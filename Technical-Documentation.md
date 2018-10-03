@@ -98,7 +98,6 @@ A data export button is located at the bottom of the page and includes the optio
 
 * Confirm that when cell annotations are turned off, hovering over the cells in following fields will still have the % data appear: CRF's Entered, Source Data Verified, Ready for Freeze, Frozen, Signed, and Locked
 * Confirm that when cell annotations are turned off, hovering over the cells in following fields will still have the query sums data appear: Open Queries, Answered Queries
-* Confirm that hovering over the header of the Answered Queries column and verify that text appears explaining the column
 
 **Exports**
 
