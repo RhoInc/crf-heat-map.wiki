@@ -71,9 +71,8 @@ A data export button is located at the bottom of the page and includes the optio
 * Confirm the Webcharts controls appear to the left of the chart
 * Confirm that a 'Ready for Freeze' column appears
 * Confirm that a filter appears for 'Subject Freeze Status' and appropriately filters the data
-* Verify you can add custom labels to nesting columns
-* Verify that the nest names appear as follows as defaults: Site Name, Subject ID, Folder, Form
-* Verify that an 'Expand All' button appears and expands all the nests when clicked
+* Verify that the default nesting column names (the Summarize by selection options) appear as: Site, Subject ID, Folder, Form
+* Verify you can add change the default labels of nesting columns to custom labels
 
 **Legends**
 
