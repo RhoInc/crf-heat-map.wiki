@@ -87,8 +87,11 @@ A data export button is located at the bottom of the page and includes the optio
 * Confirm that Form columns have a range of 0% to 100% and Query columns have a range of 0 to the max number of queries within that dataset
 * Confirm that when you click in an input box and start typing, the chart does not update as you move it, but it updates after you click out of the box.
 * Confirm that multiple column input boxes can be adjusted simultaneously
-* Confirm that the Reset SRanges button removes the filters and returns each column filter to the default
-* Change the "sliders" setting to True and confirm that when you click on a slider and drag it around on its range, the chart does not update as you move it, but it updates after you release the slider.
+* Confirm that the Reset Ranges button removes the filters and returns each column filter to the default
+* Change the "sliders" setting to True
+* Confirm that when you click on a slider and drag it around on its range, the chart does not update as you move it, but it updates after you release the slider.
+* Confirm that multiple column sliders can be adjusted simultaneously
+* Confirm that the Reset Sliders button removes the filters and returns each column filter to the default
 * Confirm that gridlines appear between cells
 * Verify that N/A cells are labeled as such
 * Verify that N/A cells are the same color as 100% columns (Dark blue)
