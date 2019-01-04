@@ -63,7 +63,6 @@ A data export button is located at the bottom of the page and includes the optio
 * Select and de-select the checkbox for Display Cell Annotations to confirm that the percentages and queries appear and disappear in the cells (%'s = completion percentage for blue cells and queries = number of queries for green cells)
 * Confirm that selecting the Expand All checkbox expands the ID column to show all of nested data
 * Confirm that de-selecting the Expand All checkbox collapses all of the nested data and only the high level ID's are displayed
-* Confirm Users can select options from the first drop-down at the top of the page: site, subject, form, or folder
 * Confirm that "Loading" text appears in the top left of the page when changing nesting or filters
 * Confirm that the Subject Status filter is multi-selectable
 * Confirm the three nesting controls appear above the chart
@@ -73,6 +72,9 @@ A data export button is located at the bottom of the page and includes the optio
 * Confirm that a filter appears for 'Subject Freeze Status' and appropriately filters the data
 * Verify that the default nesting column names (the Summarize by selection options) appear as: Site, Subject ID, Folder, Form
 * Verify you can add change the default labels of nesting columns to custom labels
+* Set the nests up to include Folder and verify that the folders are sorted numerically instead of alphabetically
+* Subset nests to 'subject' 'folder' 'form'. Verify that it doesn't take more than a few seconds.
+* Check 'Expand All' box and verify that a message appears warning the user that this action will draw a lot of rows and prompting them to confirm.
 
 **Legends**
 
@@ -86,6 +88,7 @@ A data export button is located at the bottom of the page and includes the optio
 * Confirm that each column has input boxes that appear at the top of each column
 * Confirm that Form columns have a range of 0% to 100% and Query columns have a range of 0 to the max number of queries within that dataset
 * Confirm that when you click in an input box and start typing, the chart does not update as you move it, but it updates after you click out of the box.
+* Confirm up and down arrows appear beside numbers in input boxes and that they can increase or decrease the value.
 * Confirm that multiple column input boxes can be adjusted simultaneously
 * Confirm that the Reset Ranges button removes the filters and returns each column filter to the default
 * Change the "sliders" setting to True
@@ -96,6 +99,7 @@ A data export button is located at the bottom of the page and includes the optio
 * Verify that N/A cells are labeled as such
 * Verify that N/A cells are the same color as 100% columns (Dark blue)
 * Confirm that when set a slider to a value that the parent does not match, but at least one child does, the parent remains visible and its children display below it when the nest is expanded. Verify that the parent row is shaded gray and that its percentage is still visible and shows in black text.
+* Drag a top slider below 100% and verify that it filters out N/A cells.
 
 **Hover**
 
