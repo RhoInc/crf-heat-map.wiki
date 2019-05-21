@@ -82,6 +82,8 @@ A data export button is located at the bottom of the page and includes the optio
     Download the CAT data, add an "All" value in the "Status" column and upload the updated file.
     Select the top "All" option from the Subject Status dropdown and verify that all chart data is displayed.
     Select the second "All" option and verify that only a subset is displayed.)
+* Confirm all filters are centered in the left-side panel so they can span the whole panel and their labels appear above them instead of beside them.
+* Confirm nest variables (site, subject, folder, form) appear in the controls section as drop-downs beneath the other controls and subset the data upon selection.
 
 
 **Legends**
@@ -112,6 +114,23 @@ A data export button is located at the bottom of the page and includes the optio
 * Download the CAT data (use the csv export on the Preview page, not the export on the main page), add a lengthy value in the sitename column like "wow, this is really lengthy-I'm kind of shocked at how lengthy this has gotten", and upload the updated file. Verify that this ID value in the heatmap does not wrap, gets cut off, and that you can see the full text by hovering over it
 * Confirm that setting the top level nesting variable to "Form" sets the form at the top to "DM"
 * Confirm that removing the form_ordinal setting and verify that forms display alphabetically instead
+* Verify that info bubbles no longer appear next to column headers and that hovering over these headers causes a question mark cursor and the details about the column to appear
+* Change the second nesting dropdown to "None" and verify that the third dropdown is disabled and you are unable to change it
+* Confirm that setting all values of a filter variable equal to the same value and rendering the chart will cause the filter to not show up, and a note should print to the console that it was removed (
+    Download the data file.
+    Delete all values in any of these columns: status, subjfreezeflg, sitename, subset1, subset2, subset3.
+    Upload the edited data file and re-render the chart.
+    The filter representing the edited column should not appear.)
+* Confirm that removing the following settings doesn't effect the charts ability to render appropriately (
+    visit_order_col
+    status filter_col (you'll remove the whole object so delete :
+    {
+    value_col: 'status',
+    label: 'Subject Status',
+    subject_export: true
+    }
+    subjfreezeflg filter_col (remove whole object just like above)
+)
 
 **Hover**
 
