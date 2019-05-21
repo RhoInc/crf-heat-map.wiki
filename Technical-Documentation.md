@@ -75,6 +75,14 @@ A data export button is located at the bottom of the page and includes the optio
 * Set the nests up to include Folder and verify that the folders are sorted numerically instead of alphabetically
 * Subset nests to 'subject' 'folder' 'form'. Verify that it doesn't take more than a few seconds.
 * Check 'Expand All' box and verify that a message appears warning the user that this action will draw a lot of rows and prompting them to confirm.
+* Set nesting_filters: true and verify that a section in the left column called "Nesting Filters" appears below the "Controls" section
+* Set nesting_filters: false and verify that the section in the left column called "Nesting Filters" does not appear below the "Controls" section
+* Confirm the nesting options auto change (Example: Set the nests to Subj ID, Folder, Form. Then bump them up so Folder is on top, Form is second and then the third nest should auto set to None.)
+* Confirm the "All" filter logic is working as expected (
+    Download the CAT data, add an "All" value in the "Status" column and upload the updated file.
+    Select the top "All" option from the Subject Status dropdown and verify that all chart data is displayed.
+    Select the second "All" option and verify that only a subset is displayed.)
+
 
 **Legends**
 
@@ -100,6 +108,10 @@ A data export button is located at the bottom of the page and includes the optio
 * Verify that N/A cells are the same color as 100% columns (Dark blue)
 * Confirm that when set a slider to a value that the parent does not match, but at least one child does, the parent remains visible and its children display below it when the nest is expanded. Verify that the parent row is shaded gray and that its percentage is still visible and shows in black text.
 * Drag a top slider below 100% and verify that it filters out N/A cells.
+* Set the column filter boxes to two numbers that are the same as values in that column and verify that both rows do not disappear. (e.g. using the default data set the filter for Entered to 39% - 76% and verify that the rows with 76% and 39% both stay
+* Download the CAT data (use the csv export on the Preview page, not the export on the main page), add a lengthy value in the sitename column like "wow, this is really lengthy-I'm kind of shocked at how lengthy this has gotten", and upload the updated file. Verify that this ID value in the heatmap does not wrap, gets cut off, and that you can see the full text by hovering over it
+* Confirm that setting the top level nesting variable to "Form" sets the form at the top to "DM"
+* Confirm that removing the form_ordinal setting and verify that forms display alphabetically instead
 
 **Hover**
 
@@ -117,5 +129,8 @@ A data export button is located at the bottom of the page and includes the optio
 * Verify that a csv export contains information on the currently applied filters
 * Verify that an xlsx export contains information on the currently applied filters in the second tab but does not in the first tab
 * Verify that subject status, freeze status, and site appear in the export when subject is a nest level
+
+**Miscellaneous**
+* Confirm crfHeatMap.js appears in the top-level of the repo rather than in the build folder.
 
 Regression tests filter options may vary by dataset. This test is based on the dataset dataCleaning/rx_DataPage.csv
