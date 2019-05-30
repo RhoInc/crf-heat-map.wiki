@@ -149,7 +149,10 @@ A data export button is located at the bottom of the page and includes the optio
 * Verify that an xlsx export contains information on the currently applied filters in the second tab but does not in the first tab
 * Verify that subject status, freeze status, and site appear in the export when subject is a nest level
 
-**Miscellaneous**
-* Confirm crfHeatMap.js appears in the top-level of the repo rather than in the build folder.
+Miscellaneous
+
+Confirm crfHeatMap.js appears in the top-level of the repo rather than in the build folder.
+
+Confirm the following destroy method works (It'll be easier to follow the directions here: #135 as there are also visuals in case there is something confusing about the muli-part test)
 
 Regression tests filter options may vary by dataset. This test is based on the dataset dataCleaning/rx_DataPage.csv
