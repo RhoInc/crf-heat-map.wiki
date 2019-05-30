@@ -41,19 +41,18 @@ If the user opts to turn the cell annotations off, they can still view the annot
 
 ### Export Data
 A data export button is located at the bottom of the page and includes the option to export the data as a CSV or XLSX. Exports will capture the current filtered data along with the raw data. The second tab within the export spreadsheet lists which filters the user has selected to produce the current export.
-
-## Regression Tests
+Regression Tests
 
 **Filters and Options**
-* Confirm that the 3 Summarize by drop-down filters at the top of the heat map have the following options. 1: Site, Subject ID, Folder, Form 2: Site, Subject ID, Folder, Form, None 3: Site, Subject ID, Folder, Form, None
+
 * Confirm that the default values for the Summarize by filter are Site, Subject ID, and None
 * Confirm that the Summarize by filters display the data in the correct nesting format. For instance, if the first drop-down is set to Site and the second drop-down is set to Subject ID, then the ID column should initially display Site IDs and when you click on a row it will expand to show the Subject ID rows
 * Confirm that the Site drop-down filter to the left of the heat map contains all of the sites included with the dataset
 * Confirm that the default value for the Site drop-down is All
 * Confirm that selecting a site filters the chart to show only the data associated with that site
-* Confirm that the Subject Freeze Status filter has 3 options: All (Default), Ready for Freeze and Not Ready for Freeze
-* Confirm that the default value for the Subject Freeze Status filter is All
-* Confirm that selecting Not Ready to Freeze shows only subjects associated with that status
+* Confirm that these filters should be present by default: Subset 1, Subset 2, Subset 3, Subject Freeze Status, and Subject Status. If any are missing, a warning should be in the log that reads The [ filter variable ] filter has been removed because the variable has only one level
+* Confirm that the default value for the Subject Freeze Status filter is All (If filter not present, confirm that a message error is in the log)
+* Confirm that selecting Not Ready to Freeze shows only subjects associated with that status (If filter not present, confirm that a message error is in the log)
 * Confirm that the Subject Status filter has the following options: Completed, Enrolled, Screen Failure
 * Confirm that choosing a Subject Status filter will only show subjects that are associated with that status
 * Confirm that the default is for all of the Subject Status filter options to be selected
@@ -69,22 +68,18 @@ A data export button is located at the bottom of the page and includes the optio
 * Confirm the 3 Subset controls all have the same width
 * Confirm the Webcharts controls appear to the left of the chart
 * Confirm that a 'Ready for Freeze' column appears
-* Confirm that a filter appears for 'Subject Freeze Status' and appropriately filters the data
+* Confirm that a filter appears for 'Subject Freeze Status' and appropriately filters the data (If filter not present, confirm that a message error is in the log)
 * Verify that the default nesting column names (the Summarize by selection options) appear as: Site, Subject ID, Folder, Form
-* Verify you can add change the default labels of nesting columns to custom labels
-* Set the nests up to include Folder and verify that the folders are sorted numerically instead of alphabetically
-* Subset nests to 'subject' 'folder' 'form'. Verify that it doesn't take more than a few seconds.
-* Check 'Expand All' box and verify that a message appears warning the user that this action will draw a lot of rows and prompting them to confirm.
-* Set nesting_filters: true and verify that a section in the left column called "Nesting Filters" appears below the "Controls" section
-* Set nesting_filters: false and verify that the section in the left column called "Nesting Filters" does not appear below the "Controls" section
+* Verify you can change the default labels of nesting columns to custom labels
+Set the Summarize by to Folder at the top level and verify that the folders are sorted numerically instead of alphabetically
+* Confirm that when the Summarize by subset filters nest to 'subject ID' 'folder' 'form', that it doesn't take more than a few seconds.
+Set the Summarize by nests to Subject ID, Folder, Form. Check 'Expand All' box and verify that a message appears warning the user that this action will draw a lot of rows and prompting them to confirm.
+Set nesting_filters: true and verify that a section in the left column called "Nesting Filters" appears below the "Controls" section
+Set nesting_filters: false and verify that the section in the left column called "Nesting Filters" does not appear below the "Controls" section
 * Confirm the nesting options auto change (Example: Set the nests to Subj ID, Folder, Form. Then bump them up so Folder is on top, Form is second and then the third nest should auto set to None.)
-* Confirm the "All" filter logic is working as expected (
-    Download the CAT data, add an "All" value in the "Status" column and upload the updated file.
-    Select the top "All" option from the Subject Status dropdown and verify that all chart data is displayed.
-    Select the second "All" option and verify that only a subset is displayed.)
+* Confirm the "All" filter logic is working as expected (Download the CAT data, add an "All" value in the "Status" column and upload the updated file. Select the top "All" option from the Subject Status dropdown and verify that all chart data is displayed. Select the second "All" option and verify that only a subset is displayed.)
 * Confirm all filters are centered in the left-side panel so they can span the whole panel and their labels appear above them instead of beside them.
 * Confirm nest variables (site, subject, folder, form) appear in the controls section as drop-downs beneath the other controls and subset the data upon selection.
-
 
 **Legends**
 
@@ -93,7 +88,6 @@ A data export button is located at the bottom of the page and includes the optio
 
 **Chart: Column Sliders and Appearance**
 
-* Confirm that that info bubbles appear next to each column header and that hovering over each bubble causes explanatory text to appear.
 * Confirm that an "Overall" bar appears at the top of the chart showing study averages as a top row for each column.
 * Confirm that each column has input boxes that appear at the top of each column
 * Confirm that Form columns have a range of 0% to 100% and Query columns have a range of 0 to the max number of queries within that dataset
@@ -109,20 +103,19 @@ A data export button is located at the bottom of the page and includes the optio
 * Verify that N/A cells are labeled as such
 * Verify that N/A cells are the same color as 100% columns (Dark blue)
 * Confirm that when set a slider to a value that the parent does not match, but at least one child does, the parent remains visible and its children display below it when the nest is expanded. Verify that the parent row is shaded gray and that its percentage is still visible and shows in black text.
-* Drag a top slider below 100% and verify that it filters out N/A cells.
-* Set the column filter boxes to two numbers that are the same as values in that column and verify that both rows do not disappear. (e.g. using the default data set the filter for Entered to 39% - 76% and verify that the rows with 76% and 39% both stay
-* Download the CAT data (use the csv export on the Preview page, not the export on the main page), add a lengthy value in the sitename column like "wow, this is really lengthy-I'm kind of shocked at how lengthy this has gotten", and upload the updated file. Verify that this ID value in the heatmap does not wrap, gets cut off, and that you can see the full text by hovering over it
+Drag a top slider below 100% and verify that it filters out N/A cells.
+Set the column filter boxes to two numbers that are the same as values in that column and verify that both rows do not disappear. (e.g. using the default data set the filter for Entered to 39% - 76% and verify that the rows with 76% and 39% both stay
+Download the CAT data (use the csv export on the Preview page, not the export on the main page), add a lengthy value in the sitename column like "wow, this is really lengthy-I'm kind of shocked at how lengthy this has gotten", and upload the updated file. Verify that this ID value in the heatmap does not wrap, gets cut off, and that you can see the full text by hovering over it
 * Confirm that setting the top level nesting variable to "Form" sets the form at the top to "DM"
 * Confirm that removing the form_ordinal setting and verify that forms display alphabetically instead
 * Verify that info bubbles no longer appear next to column headers and that hovering over these headers causes a question mark cursor and the details about the column to appear
-* Change the second nesting dropdown to "None" and verify that the third dropdown is disabled and you are unable to change it
+Change the second nesting dropdown to "None" and verify that the third dropdown is disabled and you are unable to change it
 * Confirm that setting all values of a filter variable equal to the same value and rendering the chart will cause the filter to not show up, and a note should print to the console that it was removed (
-    Download the data file.
-    Delete all values in any of these columns: status, subjfreezeflg, sitename, subset1, subset2, subset3.
-    Upload the edited data file and re-render the chart.
-    The filter representing the edited column should not appear.)
-* Confirm that removing the following settings doesn't effect the charts ability to render appropriately (
-    visit_order_col
+Download the data file.
+Delete all values in any of these columns: status, subjfreezeflg, sitename, subset1, subset2, subset3.
+Upload the edited data file and re-render the chart.
+The filter representing the edited column should not appear.)
+* Confirm that removing the following settings doesn't effect the charts ability to render appropriately (visit_order_col,
     status filter_col (you'll remove the whole object so delete :
     {
     value_col: 'status',
@@ -130,7 +123,7 @@ A data export button is located at the bottom of the page and includes the optio
     subject_export: true
     }
     subjfreezeflg filter_col (remove whole object just like above)
-)
+    )
 
 **Hover**
 
@@ -149,10 +142,9 @@ A data export button is located at the bottom of the page and includes the optio
 * Verify that an xlsx export contains information on the currently applied filters in the second tab but does not in the first tab
 * Verify that subject status, freeze status, and site appear in the export when subject is a nest level
 
-Miscellaneous
+**Miscellaneous**
 
-Confirm crfHeatMap.js appears in the top-level of the repo rather than in the build folder.
-
-Confirm the following destroy method works (It'll be easier to follow the directions here: #135 as there are also visuals in case there is something confusing about the muli-part test)
+* Confirm crfHeatMap.js appears in the top-level of the repo rather than in the build folder.
+* Confirm the following destroy method works (It'll be easier to follow the directions here: #135 as there are also visuals in case there is something confusing about the muli-part test)
 
 Regression tests filter options may vary by dataset. This test is based on the dataset dataCleaning/rx_DataPage.csv
