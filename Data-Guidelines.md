@@ -1,4 +1,4 @@
-The data structure the CRF Heat Map expects is one record per participant ID, per visit, per form. The variables listed below are not all required to initialize the chart, but all are used under default settings and at Rho:
+The data structure the CRF Heat Map expects is one record per participant ID, per visit, per form. The variables listed below are not all required to initialize the chart, but are all used at Rho and by default:
 
 * sitename
 * subjectnameoridentifier
