@@ -1,22 +1,28 @@
-The data structure the CRF Heat Map expects is one record per participant ID, per visit, per form.  These variables are expected:
+The data structure the CRF Heat Map expects is one record per participant ID, per visit, per form.  These variables are expected by default:
 
 * sitename
 * subjectnameoridentifier
-* foldername
-* formoid
+* folderinstancename
+* ecrfpagename
 * is_partial_entry
-* DATA_PAGE_VERIFIED
+* verified
+* needs_verification
 * ready_for_freeze
 * is_frozen
 * is_signed
+* needs_signature
 * is_locked
 * open_query_cnt
 * answer_query_cnt
-* SubjFreezeFlg
+* foldername
+* architectformname
 * status
+* subjfreezeflg
 * subset1
 * subset2
 * subset3
+* folder_ordinal
+* form_ordinal
 
 ## Data Suggestions
 
