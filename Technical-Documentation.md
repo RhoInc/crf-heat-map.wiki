@@ -141,6 +141,20 @@ The filter representing the edited column should not appear.)
 * Verify that a csv export contains information on the currently applied filters
 * Verify that an xlsx export contains information on the currently applied filters in the second tab but does not in the first tab
 * Verify that subject status, freeze status, and site appear in the export when subject is a nest level
+* Verify that a 'Report' button appears beside the regular export buttons
+* Confirm that you can download the report by clicking the button
+* Verify that the downloaded xlsx contains four tabs - one for each nesting variable
+* Set the renderer to have the nesting : Forms. Then verify that the values, colors, and order of rows in the Forms tab of the automated report match the newly rendered renderer
+* Download csv output and verify that the values under the Filter column match the names of the filters in the renderer (e.g. Site, Folder, Subset 1) not be the raw column names (e.g. sitename, foldername, subset1). Repeat for the 'Current Filters' tab in xlsx output.
+* Verify that when you open the Report export, 'folderinstancename' does not appear but instead the column header is 'Folder'.
+* Verify that when you open the xlsx export, 'sitename' does not appear but instead the column header is 'Site'.
+* Verify that when you open the xlsx export, 'subjectnameoridentifier' does not appear but instead the column header is 'Subject ID'.
+* Verify that when you open the Report export, 'ecrfpagename' does not appear but instead the column header is 'Form'
+* Confirm that when clicking on the report button, the export xlxs subject-level columns (site, subject status & subject freeze status) are not blank where their headers appear
+* The columns (site, subject status & subject freeze status) should only appear if there's a subject column (e.g. the first tab of the report shouldn't have them, but the other three should)
+* When clicking the "Report" button, verify that the Folder tab of the report has site and subject nest columns
+* When clicking the "Report" button, verify that the Form tab of the report has site, subject, and folder nest columns.
+* Change some of the filter values on the renderer. Click the "Report" button and verify that a filters tab appears in the report that matches the currently selected filters
 
 **Miscellaneous**
 
