@@ -124,6 +124,9 @@ The filter representing the edited column should not appear.)
     }
     subjfreezeflg filter_col (remove whole object just like above)
     )
+* Verify that fractions appear next to all percentages when the 'Display Fractions' control is checked and disappear when it is unchecked
+* Click an id and verify that it's children rows that appear also have fractions
+* Check a fraction and verify that it equals the percentage it's paired with (it'll round down to the percentage)
 
 **Hover**
 
@@ -141,6 +144,7 @@ The filter representing the edited column should not appear.)
 * Verify that a csv export contains information on the currently applied filters
 * Verify that an xlsx export contains information on the currently applied filters in the second tab but does not in the first tab
 * Verify that subject status, freeze status, and site appear in the export when subject is a nest level
+* Download the xslx export and verify that its colors and values in excel match those on the renderer
 * Verify that a 'Report' button appears beside the regular export buttons
 * Confirm that you can download the report by clicking the button
 * Verify that the downloaded xlsx contains four tabs - one for each nesting variable
